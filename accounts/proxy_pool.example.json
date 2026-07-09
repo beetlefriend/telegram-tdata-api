@@ -1,0 +1,4 @@
+{
+  "example_account_id": "socks5://user:pass@proxy.example.com:1080",
+  "another_account_id": "http://user:pass@proxy.example.com:8080"
+}

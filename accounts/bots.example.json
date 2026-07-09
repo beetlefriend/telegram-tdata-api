@@ -1,0 +1,8 @@
+{
+  "bots": {
+    "mybot": {
+      "token": "123456789:ABCdefGHIjklMNOpqrsTUVwxyz",
+      "label": "My Bot"
+    }
+  }
+}

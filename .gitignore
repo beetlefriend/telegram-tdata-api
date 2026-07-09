@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Runtime data — never commit real sessions
+accounts/manifest.json
+accounts/active.json
+accounts/bots.json
+accounts/proxy_pool.json
+accounts/sessions/
+accounts/*/
+!accounts/imports/
+accounts/imports/*
+!accounts/imports/.gitkeep
+!accounts/.gitkeep
+
+# Portable Telegram Desktop bundle (user-provided)
+tdata/
+Telegram*.exe
+modules/
+log*.txt
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

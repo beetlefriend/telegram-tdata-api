@@ -1,0 +1,13 @@
+{
+  "local": {
+    "label": "Local portable",
+    "source": "project root tdata/",
+    "tdata_dir": "tdata"
+  },
+  "example_account_id": {
+    "label": "Example account",
+    "source": "imported from accounts/imports/example.zip",
+    "tdata_dir": "accounts/example_account_id/tdata",
+    "proxy": "socks5://user:pass@proxy.example.com:1080"
+  }
+}
